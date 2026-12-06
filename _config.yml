@@ -10,7 +10,7 @@ email: kleiaaro@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Aaron Klein leads the pre-training team at the ELLIS Institute Tübingen (OpenEuroLLM), working on automated machine learning and large-scale pre-training of large language models.
 footer_text:
-keywords: machine learning, deep learning, science, AutoML, AWS  # add your own keywords or leave empty
+keywords: machine learning, deep learning, AutoML, large language models, pre-training, OpenEuroLLM  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon:  # the emoji used as the favicon
